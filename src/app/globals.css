@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palet Warna Elegan & Mewah */
+  --color-dark: #0F0A0B;          /* Hitam kemerahan sangat gelap */
+  --color-premium-pink: #FFB6C1;  /* Cherry Blossom Pink */
+  --color-rose-gold: #E0B0FF;     /* Soft Lavender/Rose mix */
+  --color-pearl: #F8F9FA;         /* Putih mutiara */
+  --color-gold-accent: #D4AF37;   /* Emas mewah untuk aksen kecil */
+  
+  /* Background Gradient Baru */
+  --image-premium-gradient: radial-gradient(circle at 50% 50%, #2D1B1E 0%, #0F0A0B 100%);
+  --image-pink-glow: linear-gradient(to right, #FFB6C1, #E0B0FF);
+
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+}
+
+:root {
+  background-color: #0F0A0B;
+  color: #F8F9FA;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #0F0A0B;
+}
